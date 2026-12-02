@@ -1,5 +1,7 @@
 # LogPress: Semantic Log Compression System
 
+**Read online:** [adam-bouafia.github.io/LogPress](https://adam-bouafia.github.io/LogPress/)
+
 A log compression system that achieves **up to 39x compression ratios** using semantic understanding and structure-aware encoding.
 
 ## Overview
